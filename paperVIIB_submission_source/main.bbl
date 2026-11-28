@@ -1,0 +1,32 @@
+\begin{thebibliography}{4}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Fluehmann et~al.(2019)Fluehmann, Nguyen, Marinelli, Negnevitsky, Mehta, and Home]{Fluehmann2019}
+Christa Fluehmann, T.~L. Nguyen, Matteo Marinelli, Vlad Negnevitsky, Karan Mehta, and Jonathan~P. Home.
+\newblock Encoding a qubit in a trapped-ion mechanical oscillator.
+\newblock \emph{Nature}, 566:\penalty0 513--517, 2019.
+\newblock \doi{10.1038/s41586-019-0960-6}.
+
+\bibitem[Burd et~al.(2019)Burd, Srinivas, Bollinger, Wilson, Wineland, Leibfried, Slichter, and Allcock]{Burd2019}
+S.~C. Burd, R.~Srinivas, J.~J. Bollinger, A.~C. Wilson, D.~J. Wineland, D.~Leibfried, D.~H. Slichter, and D.~T.~C. Allcock.
+\newblock Quantum amplification of mechanical oscillator motion.
+\newblock \emph{Science}, 364\penalty0 (6446):\penalty0 1163--1165, 2019.
+\newblock \doi{10.1126/science.aaw2884}.
+
+\bibitem[Thomas et~al.(2021)Thomas, Parniak, \O{}stfeldt, M\o{}ller, B\ae{}rentsen, Tsaturyan, Schliesser, Appel, Zeuthen, and Polzik]{Thomas2021}
+Rodrigo~A. Thomas, Micha\l{} Parniak, Christoffer \O{}stfeldt, Christoffer~B. M\o{}ller, Christian B\ae{}rentsen, Yeghishe Tsaturyan, Albert Schliesser, J\"urgen Appel, Emil Zeuthen, and Eugene~S. Polzik.
+\newblock Entanglement between distant macroscopic mechanical and spin systems.
+\newblock \emph{Nature Physics}, 17:\penalty0 228--233, 2021.
+\newblock \doi{10.1038/s41567-020-1031-5}.
+
+\bibitem[Novikov et~al.(2025)Novikov, Jia, Brasil, Grimaldi, Bocoum, Balabas, M\"uller, Zeuthen, and Polzik]{Novikov2025}
+Valeriy Novikov, Jun Jia, T\'ulio~Brito Brasil, Andrea Grimaldi, Ma\"imouna Bocoum, Mikhail Balabas, J\"org~Helge M\"uller, Emil Zeuthen, and Eugene~Simon Polzik.
+\newblock Hybrid quantum network for sensing in the acoustic frequency range.
+\newblock \emph{Nature}, 643:\penalty0 955--960, 2025.
+\newblock \doi{10.1038/s41586-025-09224-3}.
+
+\end{thebibliography}

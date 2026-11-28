@@ -3,9 +3,12 @@
 
 import json
 import itertools
+import warnings
 from pathlib import Path
 
 import numpy as np
+
+warnings.filterwarnings("ignore", message=".*encountered in matmul", category=RuntimeWarning)
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -293,7 +296,8 @@ def main():
     rw_derivatives = (
         rw_modes[:, None] * rw_grid[None, :] ** (rw_modes[:, None] - 1.0)
     )
-    rw_q_complex = np.trapz(
+    _trapz = getattr(np, "trapezoid", None) or getattr(np, "trapz")
+    rw_q_complex = _trapz(
         rw_derivatives * np.exp(-2j * 2.35 * rw_grid)[None, :],
         rw_grid,
         axis=1,
